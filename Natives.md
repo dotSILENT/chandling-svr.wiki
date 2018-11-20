@@ -34,7 +34,7 @@ Resets the handling for a particular model to it's defaults
 #### ResetVehicleHandling`(vehicleid)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
-> **Returns**
+>* **Returns**
 >    * `false` on failure or when vehicle has no handling modifications, `true` otherwise
 
 Resets the handling for a particular vehicle to it's current model handling (including the modifications of the model handlig)
