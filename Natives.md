@@ -10,7 +10,7 @@ Returns the type of the handling attribute, can be used for example when fetchin
 
 ***
 
-#### IsPlayerUsingCHandling`(playerid)`
+### IsPlayerUsingCHandling`(playerid)`
 >* **Parameters**
 >    * `playerid` The id of the player
 >* **Returns**
