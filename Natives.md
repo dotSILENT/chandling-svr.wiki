@@ -1,6 +1,6 @@
 # List of natives
 
-### GetHandlingAttribType`(CHandlingAttrib:attribute)`
+#### GetHandlingAttribType`(CHandlingAttrib:attribute)`
 >* **Parameters**
 >    * `attribute` The handling attribute
 >* **Returns**
@@ -10,7 +10,7 @@ Returns the type of the handling attribute, can be used for example when fetchin
 
 ***
 
-### IsPlayerUsingCHandling`(playerid)`
+#### IsPlayerUsingCHandling`(playerid)`
 >* **Parameters**
 >    * `playerid` The id of the player
 >* **Returns**
@@ -20,7 +20,7 @@ Checks if the player is capable of handling modifications. Although it should wo
 
 ***
 
-### ResetModelHandling`(modelid)`
+#### ResetModelHandling`(modelid)`
 >* **Parameters**
 >    * `modelid` Vehicle model id
 >* **Returns**
@@ -31,7 +31,7 @@ Resets the handling for a particular model to it's defaults
 
 ***
 
-### ResetVehicleHandling`(vehicleid)`
+#### ResetVehicleHandling`(vehicleid)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
 > **Returns**
@@ -41,7 +41,7 @@ Resets the handling for a particular vehicle to it's current model handling (inc
 
 ***
 
-### SetVehicleHandlingFloat`(vehicleid, CHandlingAttrib:attribute, Float:value)`
+#### SetVehicleHandlingFloat`(vehicleid, CHandlingAttrib:attribute, Float:value)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
 >    * `attribute` Handling attribute to set
