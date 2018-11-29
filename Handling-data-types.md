@@ -1,5 +1,3 @@
-# Handling data types
-
 Most of the handling attributes are `float`s, however some of them are different and need to be treated according to their data type.
 
 ### Table of CHandling data types and functions that should be used for them
