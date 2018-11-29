@@ -10,7 +10,7 @@ Most of the handling attributes are `float`s, however some of them are different
 | TYPE_BYTE | Unsigned char (8 bit) | Same as TYPE_UINT |
 | TYPE_FLAG | Unsigned integer (32 bit) | Same as TYPE_UINT |
 
-As you can see, you only need to consider float and integer when using Get and Set functions, however using [GetHandlingAttribType()](Natives#getvehiclehandlingintvehicleid-chandlingattribattribute-result) will return the proper data type of the requested attribute, so you need to take it into consideration when checking the type in Pawn. Example:
+As you can see, you only need to consider float and integer when using Get and Set functions, however using [GetHandlingAttribType()](Natives#gethandlingattribtypechandlingattribattribute) will return the proper data type of the requested attribute, so you need to take it into consideration when checking the type in Pawn. Example:
 ```pawn
 new attrib; // let's assume it's loaded from an database for example
 new Float:floatval, intval; // and this is also laoded from an database
