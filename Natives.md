@@ -2,9 +2,9 @@
 
 #### GetHandlingAttribType`(CHandlingAttrib:attribute)`
 >* **Parameters**
->    * `attribute` The handling attribute
+>    * `attribute` The handling [attribute](Handling-attributes)
 >* **Returns**
->    * Attribute type (CHandlingAttribType enum) or TYPE_NONE on failure
+>    * Attribute [type](Handling-data-types) or [TYPE_NONE](Handling-data-types) on failure
 
 Returns the type of the handling attribute, can be used for example when fetching data from a database, to know which function to call.
 
@@ -27,7 +27,7 @@ Checks if the player is capable of handling modifications. Although it should wo
 >    *  `false` on failure or when model has no handling modifications, `true` on success
 
 Resets the handling for a particular model to it's defaults
-* **IMPORTANT:** This also resets the handling for every vehicle of the same model
+* **IMPORTANT:** This also resets the handling for every vehicle of the same model, but not for those that have per-vehicle handling mods applied. These have their own copy of the handling and need to be reset manually.
 
 ***
 
@@ -37,14 +37,13 @@ Resets the handling for a particular model to it's defaults
 >* **Returns**
 >    * `false` on failure or when vehicle has no handling modifications, `true` on success
 
-Resets the handling for a particular vehicle to it's current model handling (including the modifications of the model handlig)
-
+Resets the handling for a particular vehicle to it's current model handling (not the original handling!)
 ***
 
 #### SetVehicleHandlingFloat`(vehicleid, CHandlingAttrib:attribute, Float:value)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
->    * `attribute` Handling attribute to set
+>    * `attribute` Handling [attribute](Handling-attributes) to set
 >    * `value` Value to set
 >* **Returns**
 >    * `false` on failure, `true` on success
@@ -56,31 +55,19 @@ Sets a handling attribute of specified vehicle to a float value (use it only for
 #### SetVehicleHandlingInt`(vehicleid, CHandlingAttrib:attribute, value)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
->    * `attribute` Handling attribute to set
+>    * `attribute` Handling [attribute](Handling-attributes) to set
 >    * `value` Value to set
 >* **Returns**
 >    * `false` on failure, `true` on success
 
-Sets a handling attribute of specified vehicle to an integer value (use it only for attributes of **TYPE_UINT** and **TYPE_FLAG**)
-
-***
-
-#### SetVehicleHandlingByte`(vehicleid, CHandlingAttrib:attribute, value)`
->* **Parameters**
->    * `vehicleid` ID of the vehicle
->    * `attribute` Handling attribute to set
->    * `value` Value to set
->* **Returns**
->    * `false` on failure, `true` on success
-
-Sets a handling attribute of specified vehicle to a single byte value (use it only for attributes of **TYPE_BYTE**)
+Sets a handling attribute of specified vehicle to an integer value (use it only for attributes of **TYPE_UINT**, **TYPE_FLAG** and **TYPE_BYTE**)
 
 ***
 
 #### GetVehicleHandlingFloat`(vehicleid, CHandlingAttrib:attribute, &Float:result)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
->    * `attribute` Handling attribute to set
+>    * `attribute` Handling [attribute](Handling-attributes) to set
 >    * `result` Variable in which the value will be stored
 >* **Returns**
 >    * `false` on failure, `true` on success
@@ -98,20 +85,7 @@ SetVehicleHandling(GetPlayerVehicleID(playerid), HANDL_FDRAGMULTIPLIER, val*0.98
 #### GetVehicleHandlingInt`(vehicleid, CHandlingAttrib:attribute, &result)`
 >* **Parameters**
 >    * `vehicleid` ID of the vehicle
->    * `attribute` Handling attribute to set
->    * `result` Variable in which the value will be stored
->* **Returns**
->    * `false` on failure, `true` on success
-
-Gets value of specified handling attribute and stores it in the `result` variable  
-* See [GetVehicleHandlingFloat](Natives#getvehiclehandlingfloatvehicleid-chandlingattribattribute-floatresult) for an example
-
-***
-
-#### GetVehicleHandlingByte`(vehicleid, CHandlingAttrib:attribute, &result)`
->* **Parameters**
->    * `vehicleid` ID of the vehicle
->    * `attribute` Handling attribute to set
+>    * `attribute` Handling [attribute](Handling-attributes) to set
 >    * `result` Variable in which the value will be stored
 >* **Returns**
 >    * `false` on failure, `true` on success
