@@ -1,6 +1,6 @@
 # Table of handling attributes
 
-| Attribute | Type  | Minimum | Maximum | Information |
+| Attribute | [Type](Handling-data-types)  | Minimum | Maximum | Information |
 |---|:---:|:---:|:---:|:---|
 | **HANDL_FMASS**  | TYPE_FLOAT  |  1.0 | 50000.0  |   |
 | **HANDL_FTURNMASS** | TYPE_FLOAT  | 0.0 | 50000.0  |   |
