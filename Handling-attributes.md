@@ -34,8 +34,8 @@
 | **HANDL_NMONETARYVALUE** | TYPE_UINT | 0 | N/A | **SET** is disabled |
 | **HANDL_MODELFLAGS** | TYPE_FLAG | N/A | N/A | |
 | **HANDL_HANDLINGFLAGS** | TYPE_FLAG | N/A | N/A | |
-| **HANDL_FRONTLIGHTS** | TYPE_BYTE | N/A | N/A | [See lights size enum](https://github.com/dotSILENT/chandling-svr/wiki/Handling-attributes#lights-size-enum) |
-| **HANDL_REARLIGHTS** | TYPE_BYTE | N/A | N/A | [See lights size enum](https://github.com/dotSILENT/chandling-svr/wiki/Handling-attributes#lights-size-enum) |
+| **HANDL_FRONTLIGHTS** | TYPE_BYTE | 0 | 3 | [See lights size enum](https://github.com/dotSILENT/chandling-svr/wiki/Handling-attributes#lights-size-enum) |
+| **HANDL_REARLIGHTS** | TYPE_BYTE | 0 | 3 | [See lights size enum](https://github.com/dotSILENT/chandling-svr/wiki/Handling-attributes#lights-size-enum) |
 | **HANDL_ANIMGROUP** | TYPE_BYTE | N/A | N/A | **SET** is disabled |
 
 ### Lights size enum
