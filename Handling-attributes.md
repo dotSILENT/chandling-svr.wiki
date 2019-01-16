@@ -32,7 +32,7 @@
 | **HANDL_FSEATOFFSETDISTANCE** | TYPE_FLOAT | -20.0 | 20.0 | |
 | **HANDL_FCOLLISIONDAMAGEMULT** | TYPE_FLOAT | 0.0 | 10.0 | |
 | **HANDL_NMONETARYVALUE** | TYPE_UINT | 0 | N/A | **SET** is disabled |
-| [**HANDL_MODELFLAGS**](Handling-&-model-flags) | TYPE_FLAG | N/A | N/A | See the [page](Handling-&-model-flags) about flags |
+| [**HANDL_MODELFLAGS**](Handling-&-model-flags#table-of-model-flags) | TYPE_FLAG | N/A | N/A | See the [page](Handling-&-model-flags) about flags |
 | [**HANDL_HANDLINGFLAGS**](Handling-&-model-flags) | TYPE_FLAG | N/A | N/A | See the [page](Handling-&-model-flags) about flags |
 | **HANDL_FRONTLIGHTS** | TYPE_BYTE | 0 | 3 | [See lights size enum](https://github.com/dotSILENT/chandling-svr/wiki/Handling-attributes#lights-size-enum) |
 | **HANDL_REARLIGHTS** | TYPE_BYTE | 0 | 3 | [See lights size enum](https://github.com/dotSILENT/chandling-svr/wiki/Handling-attributes#lights-size-enum) |
