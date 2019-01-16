@@ -67,7 +67,6 @@
 | MFLAG_IS_HATCHBACK | 0x80000000 |
 
 # Usage
-**Only handling flags can be changed, model flags are read-only**
 
 Handling flags are regular bit flags, there are 4 macros defined to help operating on them:
 * **FLAG_IS_ENABLED**(`flag_var`, `flag`) - Checks if a certain `flag` is enabled in the `flag_var` variable
