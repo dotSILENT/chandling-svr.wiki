@@ -100,7 +100,7 @@ Gets value of specified handling attribute and stores it in the `result` variabl
 >    * `modelid` The model ID
 >    * `attribute` Handling [attribute](Handling-attributes) to set
 >    * `value` The float value to set
-> **Returns**
+>* **Returns**
 >    * `false` on failure, `true` on success
 
 Sets a handling attribute of the specified model to a float value, use it only for attributes of type **TYPE_FLOAT**
@@ -114,7 +114,7 @@ The change wont affect vehicles that **already** have any handling modifications
 >    * `modelid` The model ID
 >    * `attribute` Handling [attribute](Handling-attributes) to set
 >    * `value` The integer value to set
-> **Returns**
+>* **Returns**
 >    * `false` on failure, `true` on success
 
 Sets a handling attribute of the specified model to a integer value (use it only for attributes of **TYPE_UINT**, **TYPE_FLAG** and **TYPE_BYTE**)
@@ -128,7 +128,7 @@ The change wont affect vehicles that **already** have any handling modifications
 >    * `modelid` The model ID
 >    * `attribute` Handling [attribute](Handling-attributes) to get
 >    * `result` Variable in which the value will be stored
-> * **Returns**
+>* **Returns**
 >    * `false` on failure, `true` on success
 
 Gets value of specified handling attribute from the model and stores it in the `result` variable  
@@ -141,7 +141,7 @@ Gets value of specified handling attribute from the model and stores it in the `
 >    * `modelid` The model ID
 >    * `attribute` Handling [attribute](Handling-attributes) to get
 >    * `result` Variable in which the value will be stored
-> * **Returns**
+>* **Returns**
 >    * `false` on failure, `true` on success
 
 Gets value of specified handling attribute from the model and stores it in the `result` variable  
@@ -154,7 +154,7 @@ Gets value of specified handling attribute from the model and stores it in the `
 >    * `modelid` The model ID
 >    * `attribute` Handling [attribute](Handling-attributes) to get
 >    * `result` Variable in which the value will be stored
-> * **Returns**
+>* **Returns**
 >    * `false` on failure, `true` on success
 
 Gets the **original** GTA value for specified handling attribute and stores it in the `result` variable  
@@ -167,7 +167,7 @@ Gets the **original** GTA value for specified handling attribute and stores it i
 >    * `modelid` The model ID
 >    * `attribute` Handling [attribute](Handling-attributes) to get
 >    * `result` Variable in which the value will be stored
-> * **Returns**
+>* **Returns**
 >    * `false` on failure, `true` on success
 
 Gets the **original** GTA value for specified handling attribute and stores it in the `result` variable  
