@@ -94,3 +94,83 @@ Gets value of specified handling attribute and stores it in the `result` variabl
 * See [GetVehicleHandlingFloat](Natives#getvehiclehandlingfloatvehicleid-chandlingattribattribute-floatresult) for an example
 
 ***
+
+#### SetModelHandlingFloat`(modelid, CHandlingAttrib:attribute, Float:value)`
+>* **Parameters**
+>    * `modelid` The model ID
+>    * `attribute` Handling [attribute](Handling-attributes) to set
+>    * `value` The float value to set
+> **Returns**
+>    * `false` on failure, `true` on success
+
+Sets a handling attribute of the specified model to a float value, use it only for attributes of type **TYPE_FLOAT**
+
+The change wont affect vehicles that **already** have any handling modifications (**SetVehicleHandling**...), because they are using their own copy of the (previous) model handling. For that reason, SetModelHandling functions should be used only in OnGameModeInit.
+
+***
+
+#### SetModelHandlingInt`(modelid, CHandlingAttrib:attribute, value)`
+>* **Parameters**
+>    * `modelid` The model ID
+>    * `attribute` Handling [attribute](Handling-attributes) to set
+>    * `value` The integer value to set
+> **Returns**
+>    * `false` on failure, `true` on success
+
+Sets a handling attribute of the specified model to a integer value (use it only for attributes of **TYPE_UINT**, **TYPE_FLAG** and **TYPE_BYTE**)
+
+The change wont affect vehicles that **already** have any handling modifications (**SetVehicleHandling**...), because they are using their own copy of the (previous) model handling. For that reason, SetModelHandling functions should be used only in OnGameModeInit.
+
+***
+
+#### GetModelHandlingFloat`(modelid, CHandlingAttrib:attribute, &Float:result)`
+>* **Parameters**
+>    * `modelid` The model ID
+>    * `attribute` Handling [attribute](Handling-attributes) to get
+>    * `result` Variable in which the value will be stored
+> * **Returns**
+>    * `false` on failure, `true` on success
+
+Gets value of specified handling attribute from the model and stores it in the `result` variable  
+* See [GetVehicleHandlingFloat](Natives#getvehiclehandlingfloatvehicleid-chandlingattribattribute-floatresult) for an example
+
+***
+
+#### GetModelHandlingInt`(modelid, CHandlingAttrib:attribute, &result)`
+>* **Parameters**
+>    * `modelid` The model ID
+>    * `attribute` Handling [attribute](Handling-attributes) to get
+>    * `result` Variable in which the value will be stored
+> * **Returns**
+>    * `false` on failure, `true` on success
+
+Gets value of specified handling attribute from the model and stores it in the `result` variable  
+* See [GetVehicleHandlingFloat](Natives#getvehiclehandlingfloatvehicleid-chandlingattribattribute-floatresult) for an example
+
+***
+
+#### GetDefaultHandlingFloat`(modelid, CHandlingAttrib:attribute, &Float:result)`
+>* **Parameters**
+>    * `modelid` The model ID
+>    * `attribute` Handling [attribute](Handling-attributes) to get
+>    * `result` Variable in which the value will be stored
+> * **Returns**
+>    * `false` on failure, `true` on success
+
+Gets the **original** GTA value for specified handling attribute and stores it in the `result` variable  
+* See [GetVehicleHandlingFloat](Natives#getvehiclehandlingfloatvehicleid-chandlingattribattribute-floatresult) for an example
+
+***
+
+#### GetDefaultHandlingInt`(modelid, CHandlingAttrib:attribute, &result)`
+>* **Parameters**
+>    * `modelid` The model ID
+>    * `attribute` Handling [attribute](Handling-attributes) to get
+>    * `result` Variable in which the value will be stored
+> * **Returns**
+>    * `false` on failure, `true` on success
+
+Gets the **original** GTA value for specified handling attribute and stores it in the `result` variable  
+* See [GetVehicleHandlingFloat](Natives#getvehiclehandlingfloatvehicleid-chandlingattribattribute-floatresult) for an example
+
+***
